@@ -1,4 +1,4 @@
-Do we really need this? Probably not but in my (biased) opinion if you're working on spock, which means you're using `ssh` and probably [X-Fowarding](https://unix.stackexchange.com/questions/12755/how-to-forward-x-over-ssh-to-run-graphics-applications-remotely), then you *can* use some fancy text editor like sublime **but** in general the fact that you're interacting through an ssh tunnel will slow down operations. This slowing down of operations in my experience is pretty annoying and so, why not learn to use a light-weight hassle free editor that is already on spock ~~and is a much **much** better option than sublime, atom, [insert inferior editor]~~. 
+Do we really need this? Probably not but in my (biased) opinion if you're working on spock, which means you're using `ssh` and probably [X-Fowarding](https://unix.stackexchange.com/questions/12755/how-to-forward-x-over-ssh-to-run-graphics-applications-remotely), then you can use some fancy text editor like sublime **but** in general the fact that you're interacting through an ssh tunnel will slow down operations. This slowing down of operations in my experience is pretty annoying and so, why not learn to use a light-weight hassle free editor that is already on spock ~~and is a much **much** better option than sublime, atom, [insert inferior editor]~~. 
 
 OK, first a joke... how do we create a random sequence of character? Easy, get a bunch of undergraduates into vim and then tell them to try and figure out how to get out of vim. However bad the joke, it serves a purpose and it's this: **without patience vim can be frustrating, without willingness to Google vim can be impossible**. Keeping this in mind below I present some the bare bones to using vim. 
 
@@ -16,11 +16,11 @@ that command will start up vim, and will (after you've succeeded at writing to i
 * you should now see `:w` at the bottom left of your screen
 * hit enter
 
-A thing to note, you can also use vim to open up existing files, in the example above `my_file_name.txt` would simply be the *path* to the file you want to open. So if you are currently in the directory where `a.txt` lives, then you would do `vi a.txt`, accordingly if you are in some directory say `/scratch` and the file you want to open (again `a.txt`) is in your home directory then you would do `vi ~/a.txt` (as an aside, `~` is short hand for the *path* to your home directory which could be something like `/home/username`).
+A thing to note, you can also use vim to open up existing files, in the example above `my_file_name.txt` would simply be the path to the file you want to open. So if you are currently in the directory where `a.txt` lives, then you would do `vi a.txt`, accordingly if you are in some directory say `/scratch` and the file you want to open (again `a.txt`) is in your home directory then you would do `vi ~/a.txt` (as an aside, `~` is short hand for the path to your home directory which could be something like `/home/username`).
 
-That sequence (before the note/aside) saves your changes and does not take you out of vim. That sequence also demonstrates a pattern for commands in vim. There are possibly an enumerable number of commands (because of addons) that you can perform while in vim, and for any command the first "element" of it *must* be the character `:`, hence we do `shift`+`;` to get `:`
+That sequence (before the note/aside) saves your changes and does not take you out of vim. That sequence also demonstrates a pattern for commands in vim. There are possibly an enumerable number of commands (because of addons) that you can perform while in vim, and for any command the first "element" of it must be the character `:`, hence we do `shift`+`;` to get `:`
 
-Likewise to *evaluate* that command you must hit enter once you've gotten your desired pattern (where a pattern simply means something like `:w`). 
+Likewise to evaluate that command you must hit enter once you've gotten your desired pattern (where a pattern simply means something like `:w`). 
 
 Given the information above lets briefly look at some other commands: 
 * Saving your changes to a file and exiting vim `:x`
