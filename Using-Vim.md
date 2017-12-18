@@ -18,7 +18,7 @@ that command will start up vim, and will (after you've succeeded at writing to i
 
 A thing to note, you can also use vim to open up existing files, in the example above `my_file_name.txt` would simply be the path to the file you want to open. So if you are currently in the directory where `a.txt` lives, then you would do `vi a.txt`, accordingly if you are in some directory say `/scratch` and the file you want to open (again `a.txt`) is in your home directory then you would do `vi ~/a.txt` (as an aside, `~` is short hand for the path to your home directory which could be something like `/home/username`).
 
-That sequence (before the note/aside) saves your changes and does not take you out of vim. That sequence also demonstrates a pattern for commands in vim. There are possibly an enumerable number of commands (because of addons) that you can perform while in vim, and for any command the first "element" of it must be the character `:`, hence we do `shift`+`;` to get `:`
+That sequence (before the note/aside) saves your changes and does not take you out of vim. That sequence also demonstrates a pattern for commands in vim. There are possibly an innumerable number of commands (because of addons) that you can perform while in vim, and for any command the first "element" of it must be the character `:`, hence we do `shift`+`;` to get `:`
 
 Likewise to evaluate that command you must hit enter once you've gotten your desired pattern (where a pattern simply means something like `:w`). 
 
