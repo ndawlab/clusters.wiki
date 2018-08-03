@@ -31,7 +31,6 @@ sbatch /path/to/run_mat.sh
 
 example bash file: 
 
-#!/bin/bash
 
 ```bash
 #!/bin/bash
@@ -48,5 +47,5 @@ cd /jukebox/daw/yoel
 echo "my SLURM_ARRAY_TASK_ID: " $SLURM_ARRAY_TASK_ID
 matlab -nojvm -nodisplay -r "s_num=$SLURM_ARRAY_TASK_ID;run_my_batch(s_num);quit"
 
-then i just renamed the script that runs it to "run_my_batch", and inside it wrapped it with a function "run_my_batch"
 ```
+then i just renamed the script that runs it to "run_my_batch", and inside it wrapped it with a function "run_my_batch"
