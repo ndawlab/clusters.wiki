@@ -34,6 +34,7 @@ example bash file:
 #!/bin/bash
 
 ```bash
+#!/bin/bash
 #SBATCH --job-name=arrayJob
 #SBATCH --output=arrayJob_%A_%a.out
 #SBATCH --error=arrayJob_%A_%a.err
