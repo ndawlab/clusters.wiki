@@ -5,7 +5,8 @@ First thing we're going to do is download the miniconda installer from the minic
 Then ssh into spock: `ssh your_username@spock.princeton.edu`, now you want to paste the link after `wget`, so the command should look something like: 
 
 ````
-wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh
+wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh # ubuntu, debian, ect.
+wget https://repo.continuum.io/miniconda/Miniconda3-latest-MacOSX-x86_64.sh # mac
 ````
 
 that will put the file `Miniconda3-latest-Linux-x86_64.sh` in the directory that you ran `wget` from. Once you've done that you can do: `bash Miniconda3-latest-Linux-x86_64.sh` this will install miniconda just for you, remember to say **yes** when it asks to add miniconda to your path. 
